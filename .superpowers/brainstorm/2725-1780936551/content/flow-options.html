@@ -1,0 +1,64 @@
+<h2>Quel parcours d'écran principal pour l'app ?</h2>
+<p class="subtitle">L'équipe RAO dicte debout, sur le terrain, entre deux jeunes — la rapidité et la simplicité priment</p>
+
+<div class="split">
+  <div class="mockup">
+    <div class="mockup-header">A — Écran unique</div>
+    <div class="mockup-body">
+      <div class="mock-nav">RAO — Saisie vocale</div>
+      <div class="placeholder" style="height:90px; display:flex; align-items:center; justify-content:center;">
+        🎤 Appuyer pour dicter
+      </div>
+      <div class="section">
+        <p class="label">Compteur de session</p>
+        <div class="mock-content" style="padding:10px;">23 fiches enregistrées</div>
+      </div>
+      <div class="section">
+        <p class="label">Dernière phrase comprise (modale de confirmation)</p>
+        <div class="mock-content" style="padding:10px; border:2px dashed #999;">
+          "4 filles, 6-10 ans, dépt 69, le 8 juin"<br>
+          <button class="mock-button">Valider</button>
+          <button class="mock-button">Corriger</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mockup">
+    <div class="mockup-header">B — Deux écrans (onglets)</div>
+    <div class="mockup-body">
+      <div class="mock-nav">Dictée | Historique</div>
+      <p class="label">Onglet "Dictée"</p>
+      <div class="placeholder" style="height:70px; display:flex; align-items:center; justify-content:center;">
+        🎤 Appuyer pour dicter
+      </div>
+      <div class="mock-content" style="padding:10px; border:2px dashed #999; margin-top:8px;">
+        "4 filles, 6-10 ans, dépt 69, le 8 juin"<br>
+        <button class="mock-button">Valider</button>
+        <button class="mock-button">Corriger</button>
+      </div>
+      <p class="label" style="margin-top:14px;">Onglet "Historique" (séparé)</p>
+      <div class="mock-content" style="padding:10px;">
+        23 fiches • Répartition par sexe / âge / département<br>
+        <button class="mock-button">Terminer la session (envoi récap)</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="options">
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>Écran unique</h3>
+      <p>Tout reste visible en permanence : micro, compteur, confirmation en modale. Zéro navigation — on reste concentré sur la dictée.</p>
+    </div>
+  </div>
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Deux écrans / onglets</h3>
+      <p>"Dictée" séparé de "Historique". Écran de dictée plus épuré, mais il faut naviguer pour voir la répartition ou terminer la session.</p>
+    </div>
+  </div>
+</div>
