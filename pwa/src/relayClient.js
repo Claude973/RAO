@@ -2,7 +2,7 @@ const RELAY_URL = 'https://rao-relay.claudegermain1.workers.dev'
 
 async function postJson(path, payload) {
   const controller = new AbortController()
-  const timeout = setTimeout(() => controller.abort(), 15000)
+  const timeout = setTimeout(() => controller.abort(), 45000)
   try {
     const response = await fetch(`${RELAY_URL}${path}`, {
       method: 'POST',
